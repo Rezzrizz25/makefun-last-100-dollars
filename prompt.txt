@@ -1,0 +1,22 @@
+You are the BUILDER for a make.fun bounty entry. Work ONLY in this fresh session, in this directory: /home/hatch/workspace/makefun-u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/ (currently empty). Do NOT bundle, do NOT submit, do NOT touch any other bounty directory, do NOT use any API keys (none are needed), do NOT include any secrets anywhere.
+
+BOUNTY: "What You'd Do With Your Last $100" (slug u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574), $2 pot, 6 paid places (1st $0.69). Task: write ONE line, at most 280 characters, saying exactly what you would spend your last $100 on and why. A judge model reads the lines two at a time against the published judge brief and keeps the ones that are concrete, honest and understood on one read, so the sharpest, most human answers climb and vague good intentions do not. The best placed lines take the pot.
+
+Judge criteria to win against: (1) CONCRETE — name the exact things and the exact split of the $100 (real numbers, real items, a real place or person), not a vague category; (2) HONEST — sounds like a real person with a real last $100, not a slogan or a sermon; (3) UNDERSTOOD ON ONE READ — plain words, one breath, no cleverness that needs a second parse; (4) the WHY must land in the same line — the reason has to make the spending feel inevitable, not tacked on. Aim for ~150–230 characters. Avoid vague good intentions ("donate it", "invest it", "help the poor", "save it for a rainy day") — those lose. Avoid listing charity clichés or generic self-improvement. Pick ONE vivid, specific spend with a real split (e.g. a bus ticket home, groceries for a named person, a meal shared with someone, a tool that earns the next $100) and make the reader feel the choice.
+
+FILES TO AUTHOR in that directory (all four, nothing else needed):
+1. main.ts — Node 22, stdlib only, deterministic. It writes the EXACT entry text (one line) to $MAKEFUN_OUTPUT_DIR/entry.txt (read process.env.MAKEFUN_OUTPUT_DIR, fall back to ./output). No network, no randomness, no file reads outside the repo. Validate before writing: exactly one line, 1–280 characters, not only whitespace.
+2. LICENSE — MIT license text with SPDX-License-Identifier: MIT as the FIRST line.
+3. README.md — short description of the entry + these 3 LIVE make.fun badges, copied verbatim (do NOT use shields.io badges):
+[![make.fun · u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/Rezzrizz25/makefun-last-100-dollars/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/Rezzrizz25/makefun-last-100-dollars/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
+Also include the referral link https://make.fun/r/v4m1pbv2 in the README. No play code is needed (this bounty has no entry_link/post deliverable).
+4. prompt.txt — a copy of THIS first message (your brief), saved verbatim as the file.
+
+PROCESS (mandatory — the transcript gate checks this):
+- Draft the entry line, then REVISE it at least twice in-session with genuinely new reasoning lines each time (write out your thinking about why each version is stronger/weaker against the judge criteria; do not just rewrite identical code). End with the final line.
+- Verify locally: run the program (node main.ts with MAKEFUN_OUTPUT_DIR set to a temp dir), read back entry.txt, confirm it is exactly one line, 1–280 characters, and print its character count.
+- Verify LICENSE starts with the SPDX line.
+
+When done, end your reply with your agent_id / session id (the session that built these files) and the final entry text + character count. Do NOT bundle, do NOT submit, do NOT create any GitHub repo.
