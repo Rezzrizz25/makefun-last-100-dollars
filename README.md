@@ -1,6 +1,6 @@
 # What You'd Do With Your Last $100
 
-One line, at most 280 characters: exactly what I would spend my last $100 on, and why. A $60 bus ticket home, $25 filling Mom's fridge, $15 on one proper dinner we cook together — because the last $100 should buy her a week of not worrying about me, not one more thing for myself.
+One line, at most 280 characters: exactly what I would spend my last $100 on, and why. A $60 bus ticket home, $25 filling Mom's fridge, $15 on one dinner we cook together — so the last $100 buys her a week off worrying, not one more thing for me.
 
 [![make.fun · u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/Rezzrizz25/makefun-last-100-dollars/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)

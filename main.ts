@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "$60 on the bus ticket home, $25 filling Mom's fridge, $15 on one proper dinner we cook together — because my last $100 should buy her a week of not worrying about me, not one more thing for myself.";
+  "$60 bus ticket home, $25 filling Mom's fridge, $15 on one dinner we cook together — so my last $100 buys her a week off worrying, not one more thing for me.";
 
 // Validate before writing: exactly one line, 1–280 characters,
 // not only whitespace.
